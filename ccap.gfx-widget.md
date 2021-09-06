@@ -8,27 +8,27 @@
 # Callbacks
 
 
-* [`__on_init`](https://github.com/ClinesCapitalism/ccap-modapi-doc/wiki/ccap.gfx-widget#__on_init)
-* [`__on_close`](https://github.com/ClinesCapitalism/ccap-modapi-doc/wiki/ccap.gfx-widget#__on_close)
+* [`__on_start`](https://github.com/ClinesCapitalism/ccap-modapi-doc/wiki/ccap.gfx-widget#__on_start)
+* [`__on_stop`](https://github.com/ClinesCapitalism/ccap-modapi-doc/wiki/ccap.gfx-widget#__on_stop)
 * [`__on_show`](https://github.com/ClinesCapitalism/ccap-modapi-doc/wiki/ccap.gfx-widget#__on_show)
 * [`__on_hide`](https://github.com/ClinesCapitalism/ccap-modapi-doc/wiki/ccap.gfx-widget#__on_hide)
 
 
 ***
 
-### `__on_init`
+### `__on_start`
 
 ```cpp
-function __on_init(self)
+function __on_start(self)
 end
 ```
 
 
 ***
-### `__on_close`
+### `__on_stop`
 
 ```cpp
-function __on_close(self)
+function __on_stop(self)
 end
 ```
 
